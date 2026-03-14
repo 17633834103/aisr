@@ -1,0 +1,93 @@
+#problemSynthesisQueryNew,#tempSaveQuery,#srOuterQuery,#outSysRecordQuery,#serviceReqTypeManage,#serviceReqTypeManageLog,
+#dynamicElemsCon,#addDynamicElems,#detailSrInfoNew,#detailTrajectory,#fileInfo,#callBackPlan{
+    padding-top: 7px;
+    background: #f2f2f2;
+}
+
+.newbb1{
+    margin-bottom: 7px;
+}
+
+.newbb1>.cl{
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.newbb1>.panel-search{
+    margin-bottom: 0;
+}
+
+#fileManager{
+    margin-left: 5px;
+}
+
+#addDynamicElems{
+    overflow-y: auto;
+}
+
+.h-322{
+    height:calc(100% - 322px);
+    min-height: 240px;
+}
+
+#histogram{
+    background:#fff !important;
+    padding: 10px !important;
+}
+
+.window-shadow{
+    height: 0 !important;
+}
+.new-dao .col-4 label{
+    display: inline-block;
+    margin: 0 6px;
+    vertical-align: text-top;
+}
+#staffListGrid{
+    padding: 0 10px;
+}
+
+.H100>span.textbox{
+    height: 100px;
+}
+
+.MBT0>span>.validatebox-text{
+    padding: 4px 8px !important;
+}
+
+.input-W100 .textbox.easyui-fluid{
+    width: 100% !important;
+}
+
+.notGroup{
+    width: 25%;
+    float: left;
+}
+
+.notGroup .row{
+    padding-top: 0;
+}
+
+.myAccepted>.rowMargin>.form-label.col-2{
+    width: 8.33333%;
+}
+
+.myAccepted>.rowMargin>.formControls.col-8{
+    width: 16.66667%;
+}
+
+.listView2 .datagrid-view2 { height: 100%;}
+.listView2 .datagrid-body {height: calc(100% - 35px);}
+
+.datagrid-view100 .datagrid-view{
+    height: 100% !important;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.notGroup span.textbox.easyui-fluid{
+    height: 30px !important;
+}
+
+.notGroup span.textbox.easyui-fluid textarea{
+    height: 30px !important;
+    padding-top: 6px;
+}

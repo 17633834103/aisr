@@ -1,0 +1,122 @@
+.home-chart__item {
+  float: left;
+  width: 20%;
+  height: 210px;
+}
+
+.home-chart__box {
+  height: 150px;
+}
+
+.home-chart__title {
+  line-height: 1;
+  font-size: 12px;
+  color: #2b82ba;
+  text-align: center;
+}
+
+.home-chart__title dt {
+  margin-bottom: 5px;
+}
+
+.home-list {
+  padding: 0 5px 14px 15px;
+}
+
+.home-list__box {
+  float: left;
+  width: 20%;
+  padding-right: 10px;
+  box-sizing: border-box;
+}
+
+.worksheet {
+  width: 60%;
+}
+
+.home-list__boxinner {
+  border: 1px solid #CCCDCE;
+  border-radius: 2px;
+}
+
+.home-box__header {
+  position: relative;
+  height: 44px;
+  line-height: 44px;
+  border-bottom: 1px solid #CCCCCD;
+}
+
+.home-box__title {
+  text-indent: 15px;
+  font-size: 14px;
+  color: #54657f;
+  font-weight: 400;
+}
+
+.home-box__more {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60px;
+  height: 44px;
+  text-align: center;
+  color: #b9c1cc;
+  font-size: 12px;
+}
+
+.home-box__content {
+  height: 370px;
+  padding: 12px 0;
+  overflow: hidden;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.home-box__content table {
+  width: 100%;
+}
+
+.home-box__content thead th {
+  line-height: 20px;
+  padding: 5px 10px;
+  font-size: 12px;
+  color: #7f8fa6;
+  text-align: left;
+}
+
+.home-box__content tbody td {
+  padding: 5px 10px;
+  line-height: 20px;
+  font-size: 12px;
+  color: #111111;
+}
+
+.home-box__content li {
+  padding: 0 15px;
+}
+
+.home-box__content li a{
+  display: block;
+  height: 30px;
+  line-height: 30px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 12px;
+  color: #111;
+}
+
+.home-box__content li a:hover {
+  text-decoration: underline;
+}
+
+.home-tag {
+  display: inline-block;
+  padding: 0 5px;
+  background: #5A657F;
+  border-radius: 2px;
+  line-height: 20px;
+  font-size: 12px;
+  color: #fff;
+  white-space: nowrap;
+}

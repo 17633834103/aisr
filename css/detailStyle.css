@@ -1,0 +1,122 @@
+/*body {*/
+/*    background: #fff;*/
+/*    font-size: 14px;*/
+/*}*/
+
+.timeline {
+    position: relative;
+    padding: 0;
+    padding-top: 11px;
+    margin: 10px;
+    max-width: 700px;
+    line-height: 1;
+    color: #333;
+    list-style-type: none;
+}
+
+.timeline .timeline__line {
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    width: 2px;
+    height: 100%;
+    background: #eee;
+}
+
+.timeline .timeline__item {
+    margin-bottom: 30px;
+}
+
+/*.timeline .timeline__item .info h4 {*/
+/*    margin: 0;*/
+/*}*/
+
+.timeline .timeline__item .info a {
+    text-decoration: none;
+    color: #3498db;
+}
+
+.timeline .timeline__item .info .title b {
+    margin: 0 0.5rem;
+}
+
+.timeline .timeline__item .info .dot {
+    position: relative;
+    width: 16px;
+    height: 16px;
+    background: #0071bc;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.timeline .timeline__item .info .speaker {
+    font-weight: bold;
+}
+
+.timeline .timeline__item .info .dot::before {
+    position: absolute;
+    content: "";
+    top: -4px;
+    left: -4px;
+    right: -4px;
+    bottom: -4px;
+    background: #fff;
+}
+
+.timeline .timeline__item .info .dot::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    border: 4px solid #00bc96;
+    border-radius: inherit;
+}
+
+.timeline .timeline__item .info .time {
+    margin-right: 8px;
+    margin-left: 8px;
+    font-family: arial;
+}
+
+.timeline .timeline__item .content {
+    background: rgba(0, 162, 202 ,.2);
+    border: 1px solid #00a2ca;
+    padding: 10px;
+    margin: 10px 0 0 20px;
+    line-height: 1.5;
+    border-radius: 4px;
+    box-shadow:  2px 2px 2px rgba(0,0,0,0.02);
+    color: #2c2c2c;
+    /*font-size: 15px;*/
+}
+.showPagination .panel{ height: 100%;}
+.showPagination .datagrid-wrap.panel-body{height:100% !important;}
+.showPagination .panel .datagrid-wrap .datagrid-view{ height: calc(100% - 27px) !important;}
+
+/*工单详情*/
+#srInfoDetail>#t1ab1>.tabs-panels{
+    height: calc(100% - 359px) !important;
+}
+
+#srInfoDetail>#t1ab1>.tabs-panels>.panel>.panel-body{
+    height: 100% !important;
+}
+
+#srInfoDetail>#t1ab1>.tabs-panels>.panel,
+#detailSrInfoNew, #detailTrajectory, #fileInfo, #callBackPlan{
+    height: 100%;
+}
+
+#noDataImg{
+    margin-top: 5%;
+}
+
+#srInfoDetail>#t1ab1>.tabs-panels.NoOperation{
+    height: calc(100% - 47px) !important;
+}
+
+.NoOperation #noDataImg{
+    margin-top: 15%;
+}

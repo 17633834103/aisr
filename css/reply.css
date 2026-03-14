@@ -1,0 +1,83 @@
+.reply-title {
+  padding: 0 0 0 30px;
+}
+
+.icon-edit {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  margin-right: 6px;
+  background: url(../image/icon-edit.png) no-repeat 0 0;
+  background-size: 22px 22px;
+  vertical-align: middle;
+}
+
+.icon-msg {
+  display: inline-block;
+  width: 16px;
+  height: 14px;
+  background: url(../image/icon-msg.png) no-repeat 0 0;
+  background-size: 16px 14px;
+  vertical-align: middle;
+}
+
+.icon-attach {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background: url(../image/icon-attach.png) no-repeat 0 0;
+  background-size: 16px 16px;
+  vertical-align: middle;
+}
+
+.reply-list {
+  padding: 60px;
+}
+
+.reply-item {
+  position: relative;
+  margin-bottom: 20px;
+  padding: 0 0 0 30px;
+}
+
+.reply-item .icon-attach {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.reply-item .icon-msg {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.reply-item__headr {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #4A4A4A;
+  line-height: 1;
+}
+
+.reply-item__headr span {
+  margin-right: 25px;
+}
+
+.reply-item__content {
+  font-size: 14px;
+  color: #000000;
+  line-height: 22px;
+}
+
+.reply-item__action {
+  display: inline-block;
+  line-height: 2;
+  margin: 10px 0;
+  padding: 0 5px;
+  background-color: #7FBF36;
+  color: #fff;
+  font-size: 12px;
+}
+
+.reply-item__info {
+  line-height: 24px;
+}
